@@ -1,0 +1,8 @@
+{
+  "name": "TeamFlow",
+  "description": "AI-powered collaboration cognitive and emotional analysis platform for efficient team meetings.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
